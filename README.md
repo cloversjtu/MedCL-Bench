@@ -310,3 +310,16 @@ For Qwen-based experiments, after testing you still need to run:
 
 ```bash
 python scorer.py --saving_dir runs_NLG/Qwen3_4b/OLORA
+## Citation
+
+If you use MedCL-Bench in your research, please cite our paper:
+
+```bibtex
+@article{zeng2026medcl,
+  title={MedCL-bench: benchmarking stability-efficiency trade-offs and scaling in biomedical continual learning},
+  author={Zeng, Min and Zhou, Shuang and Zhan, Zaifu and Zhang, Rui},
+  journal={arXiv preprint arXiv:2603.16738},
+  year={2026}
+}
+```
+
