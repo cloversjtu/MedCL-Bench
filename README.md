@@ -1,3 +1,11 @@
+[![arXiv](https://img.shields.io/badge/arXiv-2603.16738-b31b1b.svg)](https://arxiv.org/abs/2603.16738)
+
+**Paper:** Stability and Robustness of Continual Learning in Biomedical Language Models
+
+**Authors:** Min Zeng, Shuang Zhou, Zaifu Zhan, Rui Zhang
+
+**Preprint (earlier version):** [arXiv:2603.16738](https://arxiv.org/abs/2603.16738)
+
 <h1 align="center">MedCL-Bench</h1>
 
 <h3 align="center">
