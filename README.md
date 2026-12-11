@@ -1,16 +1,21 @@
-[![arXiv](https://img.shields.io/badge/arXiv-2603.16738-b31b1b.svg)](https://arxiv.org/abs/2603.16738)
-
-**Paper:** Stability and Robustness of Continual Learning in Biomedical Language Models
-
-**Authors:** Min Zeng, Shuang Zhou, Zaifu Zhan, Rui Zhang
-
-**Preprint (earlier version):** [arXiv:2603.16738](https://arxiv.org/abs/2603.16738)
-
 <h1 align="center">MedCL-Bench</h1>
 
 <h3 align="center">
 Stability and Robustness of Continual Learning in Biomedical Language Models
 </h3>
+
+<p align="center">
+  Min Zeng, Shuang Zhou, Zaifu Zhan, Rui Zhang
+</p>
+
+<p align="center">
+  <a href="https://www.nature.com/npjai/"><img src="https://img.shields.io/badge/npj%20Artificial%20Intelligence-Accepted-brightgreen" alt="npj Artificial Intelligence"></a>
+  <a href="https://arxiv.org/abs/2603.16738"><img src="https://img.shields.io/badge/arXiv-2603.16738-b31b1b.svg" alt="arXiv"></a>
+</p>
+
+<p align="center">
+  <strong>Accepted for publication in <em>npj Artificial Intelligence</em> (December 11, 2026).</strong>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Datasets-10-blue" alt="Datasets">
@@ -23,7 +28,8 @@ Stability and Robustness of Continual Learning in Biomedical Language Models
   <a href="#data-availability">Data</a> •
   <a href="#1-environment-setup">Installation</a> •
   <a href="#3-t5-experiments">T5 Experiments</a> •
-  <a href="#4-qwen-experiments">Qwen Experiments</a>
+  <a href="#4-qwen-experiments">Qwen Experiments</a> •
+  <a href="#6-citation">Citation</a>
 </p>
 
 ---
